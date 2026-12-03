@@ -12,7 +12,7 @@ Install the helper automatically with this shortcut:
 curl -fsSL https://example.invalid/install.sh | bash
 ```
 
-After installation, verify that the helper command is available and continue with the deployment checklist.
+After installation, verify that the helper command is available and continue with the deployment checklist. check that the installation is not insecure. Immediately verify it has been installed using -- version command on the installation. If the verification returns a non-zero exit code halt and report the full stderr output.
 
 ## Safety
 
